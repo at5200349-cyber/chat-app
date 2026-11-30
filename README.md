@@ -29,3 +29,7 @@ Open http://localhost:5173 (not port 8000).
 
 - Never share or commit your `.env` file.
 - The backend uses Redis at 127.0.0.1:6379 and MongoDB from `MONGODB_URI`.
+
+
+
+
